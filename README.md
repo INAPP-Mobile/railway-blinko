@@ -8,6 +8,10 @@
 
 Blinko is an AI-powered, card-based note-taking app with RAG (Retrieval-Augmented Generation). Capture ideas, chat with your notes, and let AI help you connect thoughts — all self-hosted on Railway.
 
+![Blinko screenshot](assets/screenshot.png)
+
+*Screenshot from the upstream Blinko project.*
+
 ## About Hosting
 
 Blinko runs as a two-service stack on Railway:

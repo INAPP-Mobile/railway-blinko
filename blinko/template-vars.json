@@ -1,6 +1,6 @@
 {
   "DATABASE_URL": {
-    "defaultValue": "postgresql://postgres:postgres@postgres.railway.internal:5432/blinko",
+    "defaultValue": "postgresql://postgres:${{postgres.POSTGRES_PASSWORD}}@postgres.railway.internal:5432/blinko",
     "description": "PostgreSQL connection string. Defaults to a literal credential matched against the sibling postgres service's POSTGRES_PASSWORD. For production, rotate POSTGRES_PASSWORD in the postgres service AND update this URL to match (path component /blinko is the database name created by POSTGRES_DB).",
     "isOptional": false
   },
@@ -11,7 +11,7 @@
   },
   "NEXTAUTH_URL": {
     "defaultValue": "https://${{RAILWAY_PUBLIC_DOMAIN}}",
-    "description": "Public URL of your Blinko instance. Required for auth callbacks. The https:// prefix is mandatory — RAILWAY_PUBLIC_DOMAIN resolves to the bare domain only.",
+    "description": "Public URL of your Blinko instance. Required for auth callbacks. The https:// prefix is mandatory \u2014 RAILWAY_PUBLIC_DOMAIN resolves to the bare domain only.",
     "isOptional": false
   }
 }
